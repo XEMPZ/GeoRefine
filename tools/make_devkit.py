@@ -24,7 +24,7 @@ OUT = DIST / f"GeoRefine-开发交接包-v{VERSION}.zip"
 
 INCLUDE_DIRS = ["app", "tests", "tools", "docs", "sample_data", "ellipsoids"]
 INCLUDE_FILES = ["main.py", "run_tests.py", "requirements.txt", "requirements-lock.txt",
-                 "GeoRefine.spec", "README.md", "ARCHITECTURE.md", "LICENSE",
+                 "GeoRefine.spec", "README.md", "ARCHITECTURE.md", "LICENSE", "LICENSE-SCOPE.md",
                  "THIRD_PARTY_LICENSES.md", ".gitignore", "读我先.md"]
 SKIP_PATTERNS = ["__pycache__", "*.pyc", "*.pyo", ".pytest_cache", "*.exe", "*.pdb", "*.ilk"]
 SKIP_DIRS = {"build", "dist", ".git", "node_modules"}

@@ -35,7 +35,7 @@ OUT = DIST / NAME
 
 SRC_ITEMS = ["app", "tests", "tools", "docs", "main.py", "run_tests.py",
              "requirements.txt", "GeoRefine.spec", "README.md",
-             "ARCHITECTURE.md", "LICENSE", "THIRD_PARTY_LICENSES.md"]
+             "ARCHITECTURE.md", "LICENSE", "LICENSE-SCOPE.md", "THIRD_PARTY_LICENSES.md"]
 
 
 def run_build():
@@ -103,7 +103,7 @@ def assemble():
                                      chr(125) + chr(10), encoding="utf-8")
     (OUT / "使用说明.txt").write_text(USAGE_TEXT.replace("{V}", VERSION), encoding="utf-8")
     # 许可证也放一份在根目录，用户解压就能看到
-    for lic in ("LICENSE", "THIRD_PARTY_LICENSES.md"):
+    for lic in ("LICENSE", "LICENSE-SCOPE.md", "THIRD_PARTY_LICENSES.md"):
         if (ROOT / lic).exists():
             shutil.copy2(ROOT / lic, OUT / lic)
 
@@ -147,7 +147,7 @@ def zipit():
 def verify():
     print("[4/5] 校验 ...")
     must = ["GeoRefine.exe", "_internal", "src/main.py", "src/app",
-            "docs/技术手册.md", "LICENSE", "使用说明.txt",
+            "docs/技术手册.md", "LICENSE", "LICENSE-SCOPE.md", "THIRD_PARTY_LICENSES.md", "使用说明.txt",
             "models", "params", "logs", "config.json",
             "src/app/osgb/cpp/osgb_vertex_transform.cpp",
             "native/osgb_vertex_transform.exe", "docs/BUILD_WINDOWS_OSG.md"]
