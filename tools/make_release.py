@@ -129,7 +129,7 @@ OSGB 模型转换
     bash app/osgb/cpp/build.sh /tmp/osgb_vertex_transform
 未构建不影响其它功能。LAS/LAZ 点云转换无需任何外部工具。
 
-许可证：MIT（见 LICENSE）。第三方组件许可见 LICENSE 末尾。
+许可证：MITNC-1.0（见 LICENSE）。第三方组件许可见 THIRD_PARTY_LICENSES.md。
 """
 
 def zipit():

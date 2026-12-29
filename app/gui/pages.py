@@ -4214,7 +4214,7 @@ class HelpPage(QWidget):
 
     VERSION = "1.2"
     AUTHOR = "求道之心"
-    LICENSE = "MIT License"
+    LICENSE = "MITNC-1.0"
     REPO_URL = "https://github.com/XEMPZ/GeoRefine"
     RELEASE_URL = REPO_URL + "/releases"
     BUG_EMAIL = "jewettleah2@gmail.com"
@@ -4250,7 +4250,7 @@ class HelpPage(QWidget):
         ur.addWidget(url_label, 1)
         ur.addWidget(self.btn_copy_url)
         uv.addLayout(ur)
-        uv.addWidget(QLabel("GitHub 仓库：源代码、发行版下载与问题反馈入口（MIT 许可，可自由使用/修改/分发）。"))
+        uv.addWidget(QLabel("GitHub 仓库：源代码、发行版下载与问题反馈入口（MITNC-1.0 许可证，使用/修改/分发须遵守完整条款）。"))
         v.addWidget(gu)
 
         gb = QGroupBox("报告 BUG")
